@@ -24,7 +24,7 @@ def myfunc(x: int, y: str):
     return x * y
 
 
-def myfunclist(xs: List[int]):
+def myfunclist(xs: list[int]):
     return sum(xs)
 
 

@@ -7,7 +7,8 @@ dispatchable function that uses a store (a Mapping) to manage complex data.
 # This is what we want our "dispatchable" wrapper to look like
 
 # There should be real physical stores for those types (FVs, FittedModel) that need them
-from typing import Any, Mapping, Tuple
+from typing import Any, Tuple
+from collections.abc import Mapping
 
 import numpy as np
 from sklearn.preprocessing import MinMaxScaler

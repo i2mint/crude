@@ -8,7 +8,7 @@ from dol import Store
 mall = dict()
 
 
-def get_data(x: Dict[str, int]) -> List[str]:
+def get_data(x: dict[str, int]) -> list[str]:
     mall["salary"] = x
     return list(x.keys())
 

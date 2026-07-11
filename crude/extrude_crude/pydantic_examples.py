@@ -15,15 +15,15 @@ class SelectionValue(str, Enum):
 
 class NestedData(BaseModel):
     text: str
-    integerchoice: List[int]
+    integerchoice: list[int]
 
 
 class ExampleModel(BaseModel):
     some_text: str
     some_number: int
     some_boolean: bool
-    some_list: List[int]
-    some_dict: Dict[str, int]
+    some_list: list[int]
+    some_dict: dict[str, int]
     integer_in_range: int = Field(
         20,
         ge=10,

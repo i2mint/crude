@@ -1,5 +1,5 @@
 """A simple app to demo the use of Mappings to handle complex type"""
-from typing import Mapping
+from collections.abc import Mapping
 from i2.wrapper import wrap
 
 from enum import Enum

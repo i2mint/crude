@@ -92,7 +92,7 @@ from sklearn.decomposition import PCA
 from slang.chunkers import fixed_step_chunker
 
 
-def make_chunker(chk_size: int, chk_step: Optional[int] = None):
+def make_chunker(chk_size: int, chk_step: int | None = None):
     return partial(fixed_step_chunker, chk_size=chk_size, chk_step=chk_step)
 
 
