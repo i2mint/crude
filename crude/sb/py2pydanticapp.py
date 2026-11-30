@@ -1,3 +1,4 @@
+"""Sandbox/example module `py2pydanticapp` (not part of the tested API)."""
 from typing import List
 from streamlitfront.base import (
     BasePageFunc,

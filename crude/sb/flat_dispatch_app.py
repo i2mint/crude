@@ -1,3 +1,4 @@
+"""Sandbox/example module `flat_dispatch_app` (not part of the tested API)."""
 from streamlitfront import dispatch_funcs
 from front.scrap.pydantic_wrap import SimplePageFuncPydanticWithOutput
 from typing import Optional, Dict, List

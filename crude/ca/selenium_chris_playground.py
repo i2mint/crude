@@ -1,3 +1,4 @@
+"""Sandbox/example module `selenium_chris_playground` (not part of the tested API)."""
 import time
 from selenium import webdriver
 from selenium.webdriver.common.by import By
