@@ -1,3 +1,4 @@
+"""Sandbox/example module `pydantic_examples` (not part of the tested API)."""
 # streamlit run pydantic_streamlit_input.py
 
 import streamlit as st

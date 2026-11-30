@@ -1,3 +1,4 @@
+"""Sandbox/example module `run_both` (not part of the tested API)."""
 if __name__ == "__main__":
 
     import os

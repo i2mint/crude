@@ -1,3 +1,4 @@
+"""Sandbox/example module `flat_dispatch_app_2_6` (not part of the tested API)."""
 import streamlit_pydantic as sp
 import streamlit as st
 from typing_extensions import TypedDict
